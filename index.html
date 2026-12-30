@@ -69,7 +69,7 @@ header{background:var(--bg);border-bottom:1px solid var(--line)}.top{display:gri
 .stk{display:grid;gap:16px;grid-template-columns:minmax(0,1fr);margin-top:20px}.big3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:14px;font-size:15px}.big3 b{font-size:36px;line-height:1.3;color:var(--pt);display:block}
 table{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px}th,td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-top:1px solid var(--line)}thead th{border:0;color:var(--soft);font-weight:500}tr.us td{font-weight:700;color:var(--pt)}
 .dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 14px;margin-top:14px;align-items:center}.dl dt{display:flex;gap:8px;align-items:center;font-weight:700}
-details.q{border-top:1px solid var(--line);padding-block:10px}details.q summary{cursor:pointer;font-weight:600;min-height:34px}
+.trash{margin-top:16px}.trash>summary{cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px;min-height:44px;list-style:none}.trash>summary::-webkit-details-marker{display:none}.trash>summary::after{content:"펼치기";margin-left:auto;color:var(--pt);font-weight:600}.trash[open]>summary::after{content:"접기"}.trash h3{font-size:18px;margin-bottom:6px}.trash .tb{margin-top:20px}details.q{border-top:1px solid var(--line);padding-block:10px}details.q summary{cursor:pointer;font-weight:600;min-height:34px}
 footer{background:var(--bg);border-top:1px solid var(--line)}footer .in{padding-block:22px 34px;font-size:14px;color:var(--soft)}footer ul{padding-left:18px}
 @media(max-width:760px){.two,.fg,.big3{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.r{grid-template-columns:minmax(0,1fr)}.ax{margin-left:0}.find{grid-template-columns:minmax(0,1fr)}.stack thead{display:none}.stack tr{display:block;padding-block:10px;border-top:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:700}}
@@ -109,12 +109,15 @@ footer{background:var(--bg);border-top:1px solid var(--line)}footer .in{padding-
   <form id="cardF" class="fr"><label>이름이나 별명<input id="cn" maxlength="12" required autocomplete="off"></label><label>검사일<input id="cd" type="date" required></label><button class="btn">추가</button></form>
   <ul id="staffL" class="pl"></ul><p class="sm">만료일은 검사일에서 1년 뒤로 계산합니다. 결과서에 적힌 날짜와 맞춰 보세요. 음식을 다루는 카페와 음식점 예보에 반영됩니다.</p></section>
  <section class="pn"><h2 id="topH">실제로 많이 걸리는 순서</h2><div id="top"></div></section>
- <section class="pn tonight"><h2><span id="zh"></span> 오늘 쓰레기 배출</h2><div id="zone"><div class="fr"><label>시·도<select id="zsd"></select></label><label>시·군·구<select id="zsg"></select></label></div><label id="zl" style="display:block;margin-top:8px" hidden>우리 동네<select id="zs"></select></label><label style="display:block;margin-top:8px">동네 이름으로 찾기<input id="zq" type="search" placeholder="예: 잠실동, 송파구" autocomplete="off"></label><div id="zr" role="status"></div></div><div id="tonight"></div></section>
- <section class="pn"><h2>쓰레기 시간 직접 고치기</h2><p class="sub" id="wst"></p>
-  <form id="wF"><div class="fr"><label>시작<select id="ws"></select></label><label>끝<select id="we"></select></label></div><fieldset style="border:0;padding:0;margin:10px 0"><legend style="font-size:15px">내놓을 수 없는 요일</legend><div class="ck" id="wd"></div></fieldset><button class="btn">우리 지역 시간 저장</button> <button type="button" class="x" id="wx">입력한 시간 지우기</button></form></section>
- <section class="pn"><h2>점검 전 확인표</h2><p class="sub">내 업종에 늘 적용되는 규칙입니다. 확인한 것은 표시해 두세요.</p><ul id="chk" class="pl"></ul></section>
+ <section class="pn" style="grid-column:1/-1"><h2>점검 전 확인표</h2><p class="sub">내 업종에 늘 적용되는 규칙입니다. 확인한 것은 표시해 두세요.</p><ul id="chk" class="pl"></ul></section>
  </div>
-<section class="pn" style="margin-top:16px"><h2 id="cmpH"></h2><p class="sub">행정안전부 전국 자료입니다. 동네마다 다른 곳은 위에서 동네를 골라 보세요.</p><details class="q"><summary>지역별 표 펼치기</summary><div id="cmp"></div></details></section></div>
+<details class="pn trash" id="trD"><summary><h2>쓰레기 배출 시간 확인</h2><span id="trS" class="sm"></span></summary>
+ <div class="two">
+ <section class="tonight"><h3><span id="zh"></span> 오늘 쓰레기 배출</h3><div id="zone"><div class="fr"><label>시·도<select id="zsd"></select></label><label>시·군·구<select id="zsg"></select></label></div><label id="zl" style="display:block;margin-top:8px" hidden>우리 동네<select id="zs"></select></label><label style="display:block;margin-top:8px">동네 이름으로 찾기<input id="zq" type="search" placeholder="예: 잠실동, 송파구" autocomplete="off"></label><div id="zr" role="status"></div></div><div id="tonight"></div></section>
+ <section><h3>쓰레기 시간 직접 고치기</h3><p class="sub" id="wst"></p>
+  <form id="wF"><div class="fr"><label>시작<select id="ws"></select></label><label>끝<select id="we"></select></label></div><fieldset style="border:0;padding:0;margin:10px 0"><legend style="font-size:15px">내놓을 수 없는 요일</legend><div class="ck" id="wd"></div></fieldset><button class="btn">우리 지역 시간 저장</button> <button type="button" class="x" id="wx">입력한 시간 지우기</button></form></section>
+ </div>
+<section class="tb"><h3 id="cmpH"></h3><p class="sub">행정안전부 전국 자료입니다. 동네마다 다른 곳은 위에서 동네를 골라 보세요.</p><details class="q"><summary>지역별 표 펼치기</summary><div id="cmp"></div></details></section></details></div>
 </div>
 
 <div class="view in pg" id="v-rules" hidden>
@@ -272,7 +275,7 @@ let H={},DG={};const nm=p=>arr(DG[p]);
 function showHits(id,raw,quiet){const l=H[id]=hits(raw),el=$(id);if(!raw.trim()){el.innerHTML='';return 0}
  if(!l.length){const w=WD[place()];el.innerHTML=quiet?'':`<p class="warn" style="margin-top:8px">${wfail?'동네 자료를 불러오지 못했습니다. 새로고침해 주세요.':`"${esc(raw.trim())}"는 자료에 없는 이름입니다. ${w&&!w.z&&rec()?.start==null&&w.s.some(x=>x.some(Boolean))?`${esc(place())}는 자료에 시간이 한 가지뿐이니 아래 시간을 보세요. 다른 지역이면 시·군·구 이름으로 찾아 주세요.`:'시·군·구 이름이나 행정동 이름으로 찾아 주세요.'}`}</p>`;return 0}
  el.innerHTML=l.slice(0,8).map((x,i)=>`<button type="button" class="hit" data-h="${i}"><b>${esc(x.p)}</b>${esc(x.t.length>70?x.t.slice(0,70)+'…':x.t)}</button>`).join('')+(l.length>8?`<p class="sm" style="padding:8px 12px">${l.length-8}곳이 더 있습니다. 이름을 더 자세히 넣어 주세요.</p>`:'');return l.length}
-function pick(id,i){const x=H[id][i];if(!x)return;[me.sido]=x.p.split(' ');me.sgg=x.p.slice(me.sido.length+1);if(x.z)me.zone={...me.zone,[x.p]:x.z};$('zq').value='';$('zr').innerHTML='';save();form();draw();if(location.hash!=='#shop')location.hash='shop';setTimeout(()=>$('tonight').scrollIntoView({block:'center'}),120)}
+function pick(id,i){const x=H[id][i];if(!x)return;[me.sido]=x.p.split(' ');me.sgg=x.p.slice(me.sido.length+1);if(x.z)me.zone={...me.zone,[x.p]:x.z};$('zq').value='';$('zr').innerHTML='';save();form();draw();$('trD').open=true;if(location.hash!=='#shop')location.hash='shop';setTimeout(()=>$('tonight').scrollIntoView({block:'center'}),120)}
 function share(){const el=$('share'),act=Object.values(st).some(x=>x.q||x.plan||x.s);el.hidden=!box||!act&&!sh.on;if(el.hidden)return;
  el.innerHTML=sh.on===1?`<p>익명 기록을 보태고 있습니다. 고맙습니다.</p><button class="x" data-sh="off">그만하고 보낸 기록 지우기</button>`:sh.on===0?`<button class="x" data-sh="ask">익명 기록 보태기</button>`
  :`<p><b>다른 사장님을 위해 기록을 보태 주시겠어요?</b></p><p>어느 단계에서 멈추는지 모아 서비스를 고칩니다. 지금까지 누른 단계, 업종, 시·도, 날짜를 임의 번호와 함께 보내고 1년 뒤 지웁니다. 화면을 조금 다르게 보여드리고 비교할 수도 있습니다. 이름, 가게 이름, 금액은 보내지 않습니다.${cfg.collect?'':' 이 페이지의 운영자는 기록이 저장된 시각을 볼 수 있습니다.'} 안 하셔도 모든 기능을 쓸 수 있습니다.</p><div class="fa"><button class="btn" data-sh="on">보태기</button><button class="x" data-sh="no">괜찮습니다</button></div>`}
@@ -289,12 +292,12 @@ document.addEventListener('click',e=>{const o=e.target.closest('[data-o]');if(o)
 $('rpF').onsubmit=async e=>{if(e.submitter?.value!=='send')return;e.preventDefault();const t=key(day(0)),m=$('rpT').value.trim(),c=get('bw_rp',{});if(!m)return;if(c.d===t&&c.n>=5){$('rpM').textContent='오늘은 5건까지 보낼 수 있습니다.';return}
  $('rpB').disabled=true;const y=await out({type:'report',b:rid,msg:m.slice(0,300),d:t});$('rpM').textContent=y?'보냈습니다. 확인하고 고치겠습니다.':'보내지 못했습니다. 잠시 뒤 다시 해 주세요.';if(y)put('bw_rp',{d:t,n:c.d===t?c.n+1:1});else $('rpB').disabled=false};
 function trash(){
- $('zh').textContent=place();$('zsd').innerHTML=$('sido').innerHTML;$('zsd').value=me.sido;$('zsg').innerHTML=$('sgg').innerHTML;$('zsg').value=me.sgg;
+ $('zh').textContent=place();$('trS').textContent=place();$('zsd').innerHTML=$('sido').innerHTML;$('zsd').value=me.sido;$('zsg').innerHTML=$('sgg').innerHTML;$('zsg').value=me.sgg;
  const p=place(),u=waste(),w=WD[p],t=day(0),gz=w?.z&&!(rec()?.start!=null);
  $('zl').hidden=!gz||u?.k==='own';
  if(gz){const l=w.z;$('zs').innerHTML=`<option value="">동네를 골라 주세요 (${l.length}곳)</option>`+l.map(x=>`<option value="${esc(x[0])}">${esc(x[0].length>60?x[0].slice(0,60)+'…':x[0])}</option>`).join('');$('zs').value=l.some(x=>x[0]===me.zone?.[p])?me.zone[p]:''}
  const tel=w?.t?`${esc(w.p)} ${esc(w.t)}`:'시·군·구청 청소 담당 부서';
- if(!u||u.w&&!u.need&&u.k==='gov'&&!u.s.some(Boolean)){$('tonight').innerHTML=`<strong>${esc(p)} 배출 요일 확인 필요</strong><p>전국 자료에 ${u?'요일이 정확히 적혀 있지 않습니다':'이 지역이 없습니다'}. 문의: ${tel}. <a href="#shop">확인한 시간을 넣으면</a> 매일 알려드립니다.</p>`;return}
+ if(!u||u.w&&!u.need&&u.k==='gov'&&!u.s.some(Boolean)){$('tonight').innerHTML=`<strong>${esc(p)} 배출 요일 확인 필요</strong><p>전국 자료에 ${u?'요일이 정확히 적혀 있지 않습니다':'이 지역이 없습니다'}. 문의: ${tel}. 확인한 시간을 "쓰레기 시간 직접 고치기"에 넣으면 매일 알려드립니다.</p>`;return}
  if(u.need){$('tonight').innerHTML=`<p>${esc(p)}는 동네마다 배출 요일이 다릅니다. 동네를 고르면 오늘 내놓아도 되는지 알려드립니다.</p>`;return}
  const h=HOL[key(day(1))],h0=HOL[key(t)],ban=u.no.includes(key(t)),old=u.k==='gov'&&w.d<'2025';
  $('tonight').innerHTML=`<div>${['일반쓰레기','음식물','재활용'].map((n,i)=>{const[c,x]=stat(u.s[i],u.no);return`<div class="wr"><b>${n}</b><span><span class="${c}">${x}</span>${u.s[i]&&u.s[i][0]?`<br>${DW(u.s[i][0])}`:''}</span></div>`}).join('')}</div>`
