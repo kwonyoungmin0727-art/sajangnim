@@ -109,7 +109,7 @@ footer{background:var(--bg);border-top:1px solid var(--line)}footer .in{padding-
   <form id="cardF" class="fr"><label>이름이나 별명<input id="cn" maxlength="12" required autocomplete="off"></label><label>검사일<input id="cd" type="date" required></label><button class="btn">추가</button></form>
   <ul id="staffL" class="pl"></ul><p class="sm">만료일은 검사일에서 1년 뒤로 계산합니다. 결과서에 적힌 날짜와 맞춰 보세요. 음식을 다루는 카페와 음식점 예보에 반영됩니다.</p></section>
  <section class="pn"><h2 id="topH">실제로 많이 걸리는 순서</h2><div id="top"></div></section>
- <section class="pn tonight"><h2>오늘 쓰레기 배출</h2><div id="zone"><label>동네 찾기<input id="zq" type="search" placeholder="예: 잠실동, 송파구" autocomplete="off"></label><div id="zr" role="status"></div><label id="zl" style="display:block;margin-top:8px" hidden>우리 동네<select id="zs"></select></label></div><div id="tonight"></div></section>
+ <section class="pn tonight"><h2><span id="zh"></span> 오늘 쓰레기 배출</h2><div id="zone"><div class="fr"><label>시·도<select id="zsd"></select></label><label>시·군·구<select id="zsg"></select></label></div><label id="zl" style="display:block;margin-top:8px" hidden>우리 동네<select id="zs"></select></label><label style="display:block;margin-top:8px">동네 이름으로 찾기<input id="zq" type="search" placeholder="예: 잠실동, 송파구" autocomplete="off"></label><div id="zr" role="status"></div></div><div id="tonight"></div></section>
  <section class="pn"><h2>쓰레기 시간 직접 고치기</h2><p class="sub" id="wst"></p>
   <form id="wF"><div class="fr"><label>시작<select id="ws"></select></label><label>끝<select id="we"></select></label></div><fieldset style="border:0;padding:0;margin:10px 0"><legend style="font-size:15px">내놓을 수 없는 요일</legend><div class="ck" id="wd"></div></fieldset><button class="btn">우리 지역 시간 저장</button> <button type="button" class="x" id="wx">입력한 시간 지우기</button></form></section>
  <section class="pn"><h2>점검 전 확인표</h2><p class="sub">내 업종에 늘 적용되는 규칙입니다. 확인한 것은 표시해 두세요.</p><ul id="chk" class="pl"></ul></section>
@@ -255,13 +255,19 @@ function draw(){
 }
 // 동네 찾기: "잠실동"은 잠실4동도, "독산4동"은 "독산1,2,4동"도 찾는다. 지금 고른 지역을 먼저 보여준다.
 let wfail=false;
-function hits(raw){const q=raw.replace(/\s+/g,'');if(!q)return[];const m=q.match(/^([가-힣]+?)제?(\d*)동$/),sep='[\\d,·.~]*';
+function hit1(raw){const q=raw.replace(/\s+/g,'');if(!q)return[];const m=q.match(/^([가-힣]+?)제?(\d*)동$/),sep='[\\d,·.~]*';
  const re=m&&new RegExp('(?:^|[^가-힣])'+m[1]+(m[2]?`제?(?:${sep}[,·.])?${m[2]}(?:[,·.]${sep})?`:`(?:제?\\d${sep}|본)?(?:\\d*가\\d*)?`)+'동(?:\\d+가)?');
  const run=f=>{const o=[];for(const sd in D.places)for(const g of D.places[sd]){const p=sd+' '+g,w=WD[p],full=(sd+g).includes(q);
   if(full||(!w?.z&&nm(p).some(f)))o.push({p,z:null,t:full?(w?.z?'동네를 이어서 고르기':'지역 전체'):nm(p).filter(f).slice(0,3).join(', ')});
   if(w?.z&&!full){const b=o.length;w.z.forEach(x=>f(x[0])&&o.push({p,z:x[0],t:x[0]}));const d=o.length===b?nm(p).filter(f):[];if(d.length)o.push({p,z:null,t:d.slice(0,3).join(', ')+' (구역 목록에서 이어서 고르기)'})}}return o};
  let o=re?run(n=>re.test(n)):[];if(!o.length)o=run(n=>n.replace(/\s+/g,'').includes(q));
- return o.sort((a,b)=>(b.p===place())-(a.p===place()))}
+ const rk=x=>(x.p===place()?4:0)+(x.p.startsWith(q)?2:0)+(x.p.split(' ')[1].startsWith(q)?1:0);return o.sort((a,b)=>rk(b)-rk(a))}
+// "경기도 수원시 인계동", "서울시강남구역삼동"처럼 길게 쓴 주소는 앞의 지역으로 좁힌 뒤 마지막 이름을 찾는다.
+const SD=[[/^(서울|부산|대구|인천|대전|울산|세종)(특별자치|특별|광역)?시$/,'$1'],[/^(경기|강원|제주|전북)(특별자치)?도$/,'$1'],[/^충청(북|남)도$/,'충$1'],[/^경상(북|남)도$/,'경$1'],[/^전라북도$/,'전북'],[/^(전라남도|전남|광주광역시|전남광주통합특별시)$/,'전남광주']];
+const sdn=t=>{for(const[a,b]of SD)if(a.test(t))return t.replace(a,b);return t};
+function hits(raw){const go=T=>{T=T.map(sdn);if(T.length>1&&T[0]==='광주')T[0]='전남광주';for(let n=T.length;n>0;n--){const pre=T.slice(0,n-1),l=hit1(T[n-1]).filter(x=>pre.every(t=>x.p.includes(t)));if(l.length)return l}return[]};
+ const T=raw.trim().split(/\s+/).filter(Boolean);if(!T.length)return[];let l=go(T);if(l.length&&T.length===1)return l;
+ if(!l.length){const S=T.join('').replace(/^(서울특별시|서울시|[가-힣]{2}광역시|세종특별자치시|[가-힣]{2}특별자치도|경기도|강원도|제주도|[가-힣]{3}도|서울|부산|대구|인천|대전|울산|경기|강원|충북|충남|전북|전남|경북|경남|제주)(?=[가-힣]{2})/,'$1 ').replace(/([가-힣]+?[시군구])(?=[가-힣]{2,}\d*[동읍면가리구])/g,'$1 ').split(/\s+/);l=S.length>1?go(S):[]}return l}
 let H={},DG={};const nm=p=>arr(DG[p]);
 function showHits(id,raw,quiet){const l=H[id]=hits(raw),el=$(id);if(!raw.trim()){el.innerHTML='';return 0}
  if(!l.length){const w=WD[place()];el.innerHTML=quiet?'':`<p class="warn" style="margin-top:8px">${wfail?'동네 자료를 불러오지 못했습니다. 새로고침해 주세요.':`"${esc(raw.trim())}"는 자료에 없는 이름입니다. ${w&&!w.z&&rec()?.start==null&&w.s.some(x=>x.some(Boolean))?`${esc(place())}는 자료에 시간이 한 가지뿐이니 아래 시간을 보세요. 다른 지역이면 시·군·구 이름으로 찾아 주세요.`:'시·군·구 이름이나 행정동 이름으로 찾아 주세요.'}`}</p>`;return 0}
@@ -283,6 +289,7 @@ document.addEventListener('click',e=>{const o=e.target.closest('[data-o]');if(o)
 $('rpF').onsubmit=async e=>{if(e.submitter?.value!=='send')return;e.preventDefault();const t=key(day(0)),m=$('rpT').value.trim(),c=get('bw_rp',{});if(!m)return;if(c.d===t&&c.n>=5){$('rpM').textContent='오늘은 5건까지 보낼 수 있습니다.';return}
  $('rpB').disabled=true;const y=await out({type:'report',b:rid,msg:m.slice(0,300),d:t});$('rpM').textContent=y?'보냈습니다. 확인하고 고치겠습니다.':'보내지 못했습니다. 잠시 뒤 다시 해 주세요.';if(y)put('bw_rp',{d:t,n:c.d===t?c.n+1:1});else $('rpB').disabled=false};
 function trash(){
+ $('zh').textContent=place();$('zsd').innerHTML=$('sido').innerHTML;$('zsd').value=me.sido;$('zsg').innerHTML=$('sgg').innerHTML;$('zsg').value=me.sgg;
  const p=place(),u=waste(),w=WD[p],t=day(0),gz=w?.z&&!(rec()?.start!=null);
  $('zl').hidden=!gz||u?.k==='own';
  if(gz){const l=w.z;$('zs').innerHTML=`<option value="">동네를 골라 주세요 (${l.length}곳)</option>`+l.map(x=>`<option value="${esc(x[0])}">${esc(x[0].length>60?x[0].slice(0,60)+'…':x[0])}</option>`).join('');$('zs').value=l.some(x=>x[0]===me.zone?.[p])?me.zone[p]:''}
@@ -309,9 +316,9 @@ function form(){
 }
 function wform(){const x=waste()?.s?.[0],o=own[place()];const v=$('ws');v.value=x?.[1]??20;$('we').value=x?.[2]??24;const no=o?arr(o.noDays):x?.[0]?[0,1,2,3,4,5,6].filter(d=>!x[0].includes(d)):[6];document.querySelectorAll('[data-d]').forEach(c=>c.checked=no.includes(+c.dataset.d))}
 $('ws').innerHTML=Array.from({length:24},(_,n)=>`<option value="${n}">${n}시</option>`).join('');$('we').innerHTML=Array.from({length:36},(_,n)=>n+1).map(n=>`<option value="${n}">${hr(n)}</option>`).join('');
-$('zq').oninput=()=>showHits('zr',$('zq').value);$('zq').onkeydown=e=>{if(e.key==='Enter'&&H.zr?.length===1)pick('zr',0)};['zr','zf'].forEach(id=>$(id).onclick=e=>{const b=e.target.closest('[data-h]');if(b)pick(id,+b.dataset.h)});$('zs').onchange=e=>{me.zone={...me.zone,[place()]:e.target.value};save();draw();wform()};
+$('zq').oninput=()=>showHits('zr',$('zq').value);$('zq').onkeydown=e=>{if(e.key==='Enter'&&H.zr?.length){if(H.zr.length===1)pick('zr',0);else $('zr').querySelector('button')?.focus()}};['zr','zf'].forEach(id=>$(id).onclick=e=>{const b=e.target.closest('[data-h]');if(b)pick(id,+b.dataset.h)});$('zs').onchange=e=>{me.zone={...me.zone,[place()]:e.target.value};save();draw();wform()};
 $('wd').innerHTML=[...W].map((d,i)=>`<label><input type="checkbox" data-d="${i}" id="wd${i}">${d}</label>`).join('');
-$('sido').onchange=e=>{me.sido=e.target.value;me.sgg=D.places[me.sido][0];$('zq').value='';$('zr').innerHTML='';form();save();draw()};$('sgg').onchange=e=>{me.sgg=e.target.value;$('zq').value='';$('zr').innerHTML='';wform();save();draw()};$('biz').onchange=e=>{const b=cnt();me.biz=e.target.value;save();draw();said(`업종을 바꿨습니다: ${BIZ[me.biz]}.`,b)};
+const setP=(d,g)=>{me.sido=d;me.sgg=g||D.places[d][0];$('zq').value='';$('zr').innerHTML='';form();save();draw()};['sido','zsd'].forEach(i=>$(i).onchange=e=>setP(e.target.value));['sgg','zsg'].forEach(i=>$(i).onchange=e=>setP(me.sido,e.target.value));$('biz').onchange=e=>{const b=cnt();me.biz=e.target.value;save();draw();said(`업종을 바꿨습니다: ${BIZ[me.biz]}.`,b)};
 $('area').oninput=e=>{me.area=Math.max(0,+e.target.value||0);save();draw()};FL.forEach(k=>$(k).onchange=e=>{const b=cnt();me[k]=e.target.checked;save();draw();said(`'${e.target.parentNode.textContent.trim()}' ${me[k]?'켰습니다':'껐습니다'}.`,b)});document.addEventListener('click',e=>{if(e.target.closest?.('[data-ed]'))openSet()});
 $('wF').onsubmit=e=>{e.preventDefault();const a=+$('ws').value;let b=+$('we').value;if(b<=a)b+=24;own[place()]={start:a,end:b,noDays:[...document.querySelectorAll('[data-d]:checked')].map(c=>+c.dataset.d)};save();draw()};$('wx').onclick=()=>{delete own[place()];save();wform();draw()};
 $('cardF').onsubmit=e=>{e.preventDefault();const n=$('cn').value.trim();if(!n)return;cards=cards.filter(c=>c.n!==n);cards.push({n,d:$('cd').value});save();draw();e.target.reset();$('cn').focus()};
