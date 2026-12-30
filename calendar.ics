@@ -1,0 +1,227 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sajangnim//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:사장님 챙겨요 마감 알림
+X-WR-TIMEZONE:Asia/Seoul
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:b-voucher-2026-12-31@sajangnim
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:경영안정 바우처\, 신청하셨나요? 마감 18시
+DESCRIPTION:최대 25만 원. 전기·가스·수도요금\, 4대 보험
+ 료\, 사업용 차량 연료비에 쓸 수 있습니다. 내년 예산
+ 에는 없는 사업이라 이번이 마지막일 수 있습니다. 출
+ 처: https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=
+ PBLN_000000000128398
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:경영안정 바우처\, 신청하셨나요?
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-voucher-use-2027-02-26@sajangnim
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:받은 바우처\, 남은 돈이 있나요? 마감
+DESCRIPTION:남은 금액 전부. 기한이 지나면 남은 금액은 
+ 사라집니다. 출처: https://www.bizinfo.go.kr/sii/siia/selectSIIA20
+ 0Detail.do?pblancId=PBLN_000000000128398
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:받은 바우처\, 남은 돈이 있나요?
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b-noran-2026-12-31@sajangnim
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:노란우산\, 올해 안에 넣으면 올해 소득공제 마감
+DESCRIPTION:소득공제 200만~600만 원. 12월 31일까지 낸 돈이 
+ 내년 5월 종합소득세 신고에 반영됩니다. 공제액만큼 
+ 세금이 줄어드는 것은 아니며\, 폐업이나 노후에 대비
+ 해 묶어 두는 돈입니다. 출처: https://www.law.go.kr/LSW/lsLawL
+ inkInfo.do?lsJoLnkSeq=1000026956&chrClsCd=010202
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:노란우산\, 올해 안에 넣으면 올해 소득공제
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:minwage-notice-2026-12-31@sajangnim
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:직원에게 새 최저임금을 31일까지 알리세요
+DESCRIPTION:직원이 한 명이라도 있으면 새 최저임금 금액
+ 과 시행일을 시행 전날까지 알려야 합니다. 출처: https:
+ //www.easylaw.go.kr/CSA/template/hwp/csm/1694/1-2-3-7/parsed/content.vie
+ w.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:직원에게 새 최저임금을 31일까지 알리세요
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:minwage-2027-2027-01-01@sajangnim
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:1월 1일부터 시급 10\,700원입니다
+DESCRIPTION:2026년보다 380원 올랐습니다. 월 209시간 기준으
+ 로는 2\,236\,300원입니다. 출처: https://moel.go.kr/news/enews/re
+ port/enewsView.do?news_seq=19744
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1월 1일부터 시급 10\,700원입니다
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pension-2027-2027-01-01@sajangnim
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:국민연금 보험료율이 10%로 오릅니다
+DESCRIPTION:2026년에는 9.5%였습니다. 지역가입자인 사장님
+ 은 전액을\, 직원 몫은 사장님과 직원이 5%씩 냅니다. 
+ 출처: https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0038M0.do
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:국민연금 보험료율이 10%로 오릅니다
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hygiene-edu-food-2026-12-31@sajangnim
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[카페\, 음식점] 올해 위생교육\, 31일까지 끝내야 
+ 합니다
+DESCRIPTION:영업 중인 사장님이 매년 받는 3시간 교육입니
+ 다. 온라인으로도 들을 수 있습니다. 올해 새로 영업신
+ 고를 했다면 대상이 다를 수 있습니다. 출처: https://www.
+ geumcheon.go.kr/health/contents.do?key=4820
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:올해 위생교육\, 31일까지 끝내야 합니다
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hygiene-edu-beauty-2026-12-31@sajangnim
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[미용실] 올해 위생교육\, 31일까지 끝내야 합니다
+DESCRIPTION:미용업 사장님도 매년 위생교육을 받아야 합
+ 니다. 피부·네일·메이크업은 교육기관이 서로 다릅니
+ 다. 출처: https://www.easylaw.go.kr/CSA/template/hwp/csm/1012/3-1-1-1
+ 0/parsed/content.view.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:올해 위생교육\, 31일까지 끝내야 합니다
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:youth-verify-2027-04-08@sajangnim
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:[카페\, 음식점\, 소매점] 술·담배 판매 때 나이 
+ 확인 방법이 정해집니다
+DESCRIPTION:모바일 신분증\, 휴대전화 인증 등 7가지 방법
+ 을 정하는 시행령이 입법예고됐습니다. 출처: https://www
+ .newsis.com/view/NISX20261223_0003920330
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:술·담배 판매 때 나이 확인 방법이 정해집니
+ 다
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:l-128487-2027-01-22@sajangnim
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:2027년 친환경 냉매사용기기 교체 지원 마감
+DESCRIPTION:교체비의 최대 70%(중소기업). 10RT 이상 냉장설
+ 비나 냉동기를 쓰는 중소·중견기업 출처: https://www.sbiz
+ 24.kr/#/extldPbanc/PBLN_000000000128487
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:2027년 친환경 냉매사용기기 교체 지원
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:l-p872-2027-01-08@sajangnim
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:2027년 희망리턴패키지\, 홈플러스 피해 소상공인 
+ 지원 마감
+DESCRIPTION:대상과 금액은 공고에서 확인하세요. 출처: htt
+ ps://www.sbiz24.kr/#/pbanc/872
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:2027년 희망리턴패키지\, 홈플러스 피해 소상공
+ 인 지원
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:l-p869-2027-02-28@sajangnim
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:2026년 소공인 스마트역량교육 마감
+DESCRIPTION:무료 온라인·오프라인 교육. 소공인과 예비 
+ 소공인 출처: https://www.sbiz24.kr/#/pbanc/869
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:2026년 소공인 스마트역량교육
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:l-p679-2026-12-31@sajangnim
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:2026년 소상공인 정책자금 융자 마감
+DESCRIPTION:대상과 금액은 공고에서 확인하세요. 출처: htt
+ ps://www.sbiz24.kr/#/pbanc/679
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:2026년 소상공인 정책자금 융자
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:l-p664-2026-12-31@sajangnim
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:2026년 우리동네 크라우드펀딩 지원 마감
+DESCRIPTION:대상과 금액은 공고에서 확인하세요. 출처: htt
+ ps://www.sbiz24.kr/#/pbanc/664
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:2026년 우리동네 크라우드펀딩 지원
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

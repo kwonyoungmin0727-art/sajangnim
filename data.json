@@ -1,8 +1,10 @@
 {
  "meta": {
-  "checkedAt": "2026-12-30T08:30:00+09:00",
-  "note": "혜택 출처를 정부 공고로 바꾸고, 틀린 내용 신고와 익명 기록 기능을 추가했습니다.",
+  "checkedAt": "2026-12-30T10:20:00+09:00",
+  "note": "전국 지원 공고 134건을 추가하고, 언론 기사가 출처이던 5건을 공식 자료로 바꿨습니다.",
   "changes": [
+   "12월 30일: 시·도별 지원 공고 134건 추가",
+   "12월 30일: 노란우산, 카드 세액공제, 육아수당, 종이컵, 가격표 출처를 공식 자료로 교체",
    "12월 30일: 부산 에너지바우처 추가, 받는 돈과 빌리는 돈 구분",
    "12월 30일: 바우처와 2027년 신규 사업 출처를 정부 공고로 교체",
    "12월 30일: 틀린 내용 알리기, 포기 이유 기록 추가",
@@ -285,8 +287,8 @@
    "status": "가입 중",
    "law": "가입 중",
    "src": {
-    "name": "뉴시스",
-    "url": "https://www.newsis.com/view/NISX20261224_0003923699"
+    "name": "조세특례제한법 제86조의3",
+    "url": "https://www.law.go.kr/LSW/lsLawLinkInfo.do?lsJoLnkSeq=1000026956&chrClsCd=010202"
    },
    "checked": "2026-12-30",
    "until": "2026-12-31",
@@ -580,7 +582,7 @@
    "title": "고용보험이 없는 사장님도 육아수당을 받습니다",
    "gain": "총 150만 원 예정",
    "who": "고용보험을 적용받지 못하는 1인 자영업자",
-   "body": "정부가 2027년에 새로 만드는 수당입니다. 자녀 나이와 소득 조건은 아직 나오지 않았습니다.",
+   "body": "2027년에 새로 생기는 수당입니다. 정부는 6월부터 지급하겠다고 밝혔습니다. 자녀 나이와 소득 조건은 공고가 나와야 알 수 있습니다.",
    "todo": [
     "고용노동부 공고 기다리기"
    ],
@@ -595,11 +597,11 @@
     "kid"
    ],
    "penalty": "",
-   "status": "조건 확정 전",
-   "law": "조건 확정 전",
+   "status": "6월 시작 예정",
+   "law": "6월 시작 예정",
    "src": {
-    "name": "뉴시스",
-    "url": "https://www.newsis.com/view/NISX20261222_0003918653"
+    "name": "정책브리핑 2027년 경제정책방향",
+    "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148978499&pWise=mSub&pWiseSub=RT6"
    },
    "checked": "2026-12-30",
    "money": "get"
@@ -783,7 +785,7 @@
    "id": "papercup",
    "kind": "change",
    "title": "매장 안 종이컵, 다시 금지될 수 있습니다",
-   "body": "정부가 넓은 매장부터 단계적으로 막는 방안을 추진합니다. 33㎡와 100㎡가 거론되지만 기준과 시행일은 확인되지 않았습니다.",
+   "body": "정부가 매장 규모에 따라 단계적으로 막는 방향을 밝혔습니다. 기준 면적과 시행일은 아직 정해지지 않았습니다.",
    "todo": [
     "종이컵을 한꺼번에 많이 사 두지 않기",
     "매장용 컵이 몇 개 필요한지 세어 보기"
@@ -799,10 +801,10 @@
    "cond": [],
    "penalty": "지금은 과태료 없음",
    "status": "검토 중",
-   "law": "기후에너지환경부 업무보고(2026.8)",
+   "law": "정부 업무보고 브리핑(2025년 12월)",
    "src": {
-    "name": "네이트 뉴스",
-    "url": "https://news.nate.com/view/20260810n18861"
+    "name": "정책브리핑",
+    "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156735924"
    },
    "checked": "2026-12-30"
   },
@@ -851,11 +853,11 @@
     "sales10"
    ],
    "penalty": "",
-   "status": "국회 통과",
-   "law": "2026년 세제개편(12월 2일 의결)",
+   "status": "2027년까지 연장",
+   "law": "부가가치세법 제46조",
    "src": {
-    "name": "조세플러스",
-    "url": "https://joseplus.com/article/1065604808125651"
+    "name": "부가가치세법(국가법령정보센터)",
+    "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%B6%80%EA%B0%80%EA%B0%80%EC%B9%98%EC%84%B8%EB%B2%95/%EC%A0%9C66%EC%A1%B0"
    },
    "checked": "2026-12-30",
    "ord": 6.5,
@@ -1064,10 +1066,10 @@
    "cond": [],
    "penalty": "1차 영업정지 5일, 2차 10일, 3차 20일",
    "status": "시행 중",
-   "law": "식품위생법 시행규칙(2026.9.1 개정)",
+   "law": "식품위생법 시행규칙 별표 23",
    "src": {
-    "name": "메디팜헬스뉴스(식약처 발표)",
-    "url": "https://www.medipharmhealth.co.kr/news/article.html?no=119191"
+    "name": "국가법령정보센터 개정이유",
+    "url": "https://law.go.kr/LSW/lsRvsRsnListP.do?lsId=007634&chrClsCd=010102"
    },
    "checked": "2026-12-30"
   },
@@ -1244,6 +1246,3395 @@
    },
    "checked": "2026-12-30",
    "areaMin": 66
+  },
+  {
+   "id": "l-128548",
+   "kind": "local",
+   "title": "2026년 소상공인 상생보험 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "경남"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000128548"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-128487",
+   "kind": "local",
+   "title": "2027년 친환경 냉매사용기기 교체 지원",
+   "body": "10RT 이상 냉장설비나 냉동기를 쓰는 중소·중견기업",
+   "todo": [
+    "한국환경공단 1833-7134"
+   ],
+   "date": null,
+   "regions": [
+    "all"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "접수 중",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000128487"
+   },
+   "checked": "2026-12-30",
+   "money": "get",
+   "until": "2027-01-22",
+   "gain": "교체비의 최대 70%(중소기업)"
+  },
+  {
+   "id": "l-128355",
+   "kind": "local",
+   "title": "2027년 소상공인 경영안정 지원(시설개선, 장비구입)",
+   "body": "예천군에서 1년 이상 영업한 소상공인(2026년 12월 31일 기준)",
+   "todo": [
+    "예천군청 방문 접수, 054-650-6853"
+   ],
+   "date": null,
+   "regions": [
+    "경북 예천군"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "접수 중",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000128355"
+   },
+   "checked": "2026-12-30",
+   "money": "get",
+   "until": "2026-12-31",
+   "gain": "시설 최대 1,500만 원, 장비 최대 300만 원"
+  },
+  {
+   "id": "l-128290",
+   "kind": "local",
+   "title": "AI 맞춤형 비즈니스 솔루션 보급",
+   "body": "순천시에서 영업 중인 소상공인",
+   "todo": [
+    "순천시 소상공인원스톱지원센터 061-752-8590"
+   ],
+   "date": null,
+   "regions": [
+    "전남광주 순천시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000128290"
+   },
+   "checked": "2026-12-30",
+   "money": "get",
+   "gain": "최대 30만 원(소프트웨어 1년 구독료)"
+  },
+  {
+   "id": "l-128280",
+   "kind": "local",
+   "title": "2026년 소상공인 상생보험(대출안심보험) 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "경북"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000128280"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-128227",
+   "kind": "local",
+   "title": "2026년 중소기업 온라인 플랫폼 마케팅 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "경기 양평군"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000128227"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-128216",
+   "kind": "local",
+   "title": "2026년 중소기업 특례보증 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "강원 횡성군"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000128216"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-128129",
+   "kind": "local",
+   "title": "2026년 소상공인 특례보증 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "인천 영종구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000128129"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-127939",
+   "kind": "local",
+   "title": "AI 데이터 기반 위기징후 알람모형 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "제주"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000127939"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-127843",
+   "kind": "local",
+   "title": "2026년 중소기업 온라인 판로지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "경기 성남시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000127843"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-127748",
+   "kind": "local",
+   "title": "2026년 3차 중소기업경영안정자금",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "대구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000127748"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-127736",
+   "kind": "local",
+   "title": "2026년 소상공인 건강검진 지원 추가 모집",
+   "body": "개업 3년 이상, 최근 2년 평균 매출 8천만 원 미만인 제주 소상공인",
+   "todo": [
+    "제주경제통상진흥원 064-800-7603"
+   ],
+   "date": null,
+   "regions": [
+    "제주"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000127736"
+   },
+   "checked": "2026-12-30",
+   "money": "get",
+   "gain": "25만 원 상당"
+  },
+  {
+   "id": "l-127233",
+   "kind": "local",
+   "title": "2026년 소상공인 출산장려 아이보듬(대체인력 인건비)",
+   "body": "2026년에 출산한 경북 소상공인이나 배우자. 안동·구미·영천·경산·영양·영덕·성주·예천·울릉만 모집",
+   "todo": [
+    "모이소 앱, 1800-8730"
+   ],
+   "date": null,
+   "regions": [
+    "경북 안동시",
+    "경북 구미시",
+    "경북 영천시",
+    "경북 경산시",
+    "경북 영양군",
+    "경북 영덕군",
+    "경북 성주군",
+    "경북 예천군",
+    "경북 울릉군"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [
+    "kid"
+   ],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000127233"
+   },
+   "checked": "2026-12-30",
+   "money": "get",
+   "gain": "월 최대 200만 원, 6개월"
+  },
+  {
+   "id": "l-126944",
+   "kind": "local",
+   "title": "2026년 소상공인 특례보증 추가 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "경기 안산시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000126944"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-126815",
+   "kind": "local",
+   "title": "2026년 4분기 소상공인 육성자금",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "경남 양산시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000126815"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-126760",
+   "kind": "local",
+   "title": "2026년 소상공인 경영안정 특례보증",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "강원"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000126760"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-126739",
+   "kind": "local",
+   "title": "2026년 상인·소상공인 AI코칭 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "경북"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000126739"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-126734",
+   "kind": "local",
+   "title": "2026년 소상공인 보증료 지원",
+   "body": "영도구 소상공인. 보증서로 새 대출을 받은 경우",
+   "todo": [
+    "영도구청 방문 접수, 051-419-4476"
+   ],
+   "date": null,
+   "regions": [
+    "부산 영도구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000126734"
+   },
+   "checked": "2026-12-30",
+   "money": "loan",
+   "gain": "첫 1년 보증료의 50%, 최대 20만 원"
+  },
+  {
+   "id": "l-126662",
+   "kind": "local",
+   "title": "2026년 2차 소상공인 이자비용 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "충북 충주시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000126662"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-126643",
+   "kind": "local",
+   "title": "2026년 10차 중소기업·소상공인 자금지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "부산"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000126643"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-126597",
+   "kind": "local",
+   "title": "2026년 소상공인 희망더드림 특례보증",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "전북 임실군"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000126597"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-126580",
+   "kind": "local",
+   "title": "2026년 소상공인 IP창출지원 후속지원(상표 등)",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "대구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000126580"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-126560",
+   "kind": "local",
+   "title": "2026년 소상공인 희망더드림 특례보증",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "전북 남원시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000126560"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-126517",
+   "kind": "local",
+   "title": "2026년 하반기 소상공인 육성자금",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "경남 김해시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000126517"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-126494",
+   "kind": "local",
+   "title": "2026년 민생경제 회복·성장을 위한 3단계 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "인천"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000126494"
+   },
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "l-126422",
+   "kind": "local",
+   "title": "2026년 소상공인 특례보증 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "충남 천안시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000126422"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-126421",
+   "kind": "local",
+   "title": "2026년 소상공인 특례보증 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "충남 아산시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000126421"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-126265",
+   "kind": "local",
+   "title": "대한상공회의소 무료 경영상담 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "서울"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "접수 중",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000126265"
+   },
+   "checked": "2026-12-30",
+   "money": "help",
+   "until": "2026-12-31"
+  },
+  {
+   "id": "l-126263",
+   "kind": "local",
+   "title": "소상공인 상권분석 경영컨설팅 지원 하반기",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "대전"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000126263"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-126232",
+   "kind": "local",
+   "title": "2026년 2차 소상공인 온라인 홍보관 참여",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "서울"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000126232"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-126184",
+   "kind": "local",
+   "title": "2026년 하반기 소상공인 경영안정자금",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "대구 동구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000126184"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-126068",
+   "kind": "local",
+   "title": "2026년 4차 소상공인 경영안정자금 융자지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "울산"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000126068"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-126059",
+   "kind": "local",
+   "title": "2026년 소상공인 상생보험 지원",
+   "body": "충북에서 영업 중인 소상공인(일부 업종 제외)",
+   "todo": [
+    "생명보험 02-6951-2231, 손해보험은 대상이면 자동 가입"
+   ],
+   "date": null,
+   "regions": [
+    "충북"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "접수 중",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000126059"
+   },
+   "checked": "2026-12-30",
+   "money": "help",
+   "until": "2027-08-31",
+   "gain": "생명보험·손해보험 가입 지원"
+  },
+  {
+   "id": "l-125893",
+   "kind": "local",
+   "title": "소상공인 민생회복 대출안심보험 지원",
+   "body": "만 20~65세, 도내 금융기관 대출 잔액 1,000만 원 이상인 제주 소상공인(주점 등 일부 업종 제외)",
+   "todo": [
+    "상담센터 02-6951-2231"
+   ],
+   "date": null,
+   "regions": [
+    "제주"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "접수 중",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000125893"
+   },
+   "checked": "2026-12-30",
+   "money": "help",
+   "until": "2026-12-31",
+   "gain": "보험료 전액"
+  },
+  {
+   "id": "l-125890",
+   "kind": "local",
+   "title": "2026년 소상공인 온라인 판로·마케팅 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "울산"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000125890"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-125737",
+   "kind": "local",
+   "title": "소상공인 저금리 대환대출 특별보증 이차보전",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "제주"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000125737"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-125699",
+   "kind": "local",
+   "title": "2026년 2차 우수 소상공인 기획전 참여",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "전남광주"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000125699"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-125560",
+   "kind": "local",
+   "title": "2026년 소상공인 대상 AI 홍보 컨설팅",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "서울 서초구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000125560"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-125499",
+   "kind": "local",
+   "title": "이태원 1·2동 대상 특별 중소기업육성기금",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "서울 용산구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000125499"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-125411",
+   "kind": "local",
+   "title": "2026년 2차 소상공인 특례보증수수료 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "강원 양양군"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000125411"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-125410",
+   "kind": "local",
+   "title": "2026년 2차 소상공인 특례보증 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "강원 양양군"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000125410"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-125335",
+   "kind": "local",
+   "title": "2026년 중소기업육성자금 융자지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "제주"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000125335"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-125061",
+   "kind": "local",
+   "title": "2026년 온라인마케팅 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "경기 안산시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000125061"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-124890",
+   "kind": "local",
+   "title": "2026년 하반기 디지털 골목상점 참여",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "대전 유성구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000124890"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-124676",
+   "kind": "local",
+   "title": "2026년 하반기 소상공인 안전검사 지원(생활용품, 어린이제품)",
+   "body": "서울의 도소매·제조업 소상공인. 어린이제품은 2025년 매출 1억 400만 원 미만",
+   "todo": [
+    "서울시 02-2133-5375"
+   ],
+   "date": null,
+   "regions": [
+    "서울"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000124676"
+   },
+   "checked": "2026-12-30",
+   "money": "get",
+   "gain": "검사비 최대 200만 원"
+  },
+  {
+   "id": "l-124560",
+   "kind": "local",
+   "title": "2026년 하반기 소상공인 경영안정자금",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "대구 북구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000124560"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-124471",
+   "kind": "local",
+   "title": "2026년 생애 최초 경영안정화 교육지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "경기"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000124471"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-124246",
+   "kind": "local",
+   "title": "2026년 하반기 소상공인시장진흥자금 융자",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "인천"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000124246"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-124179",
+   "kind": "local",
+   "title": "2026년 소상공인 융자금 이차보전",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "전남광주 여수시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000124179"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-123926",
+   "kind": "local",
+   "title": "2026 디지털커머스 전문기관(소담스퀘어 in 전남)",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "전남광주"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000123926"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-123844",
+   "kind": "local",
+   "title": "2026년 하반기 중장년 소상공인 디지털 전환",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "서울"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000123844"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-123842",
+   "kind": "local",
+   "title": "2026년 하반기 위기 소상공인 조기발굴",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "서울"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000123842"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-123709",
+   "kind": "local",
+   "title": "2026년 2차 소상공인 경영안정자금",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "강원"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000123709"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-123336",
+   "kind": "local",
+   "title": "2026년 2차 서울제로마켓 활성화 참여",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "서울"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000123336"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-123202",
+   "kind": "local",
+   "title": "2026년 소상공인 온라인 플랫폼 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "울산 남구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000123202"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-122346",
+   "kind": "local",
+   "title": "2026년 원도심·지역상권 활성화를 위한 상권 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "인천"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000122346"
+   },
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "l-122254",
+   "kind": "local",
+   "title": "2026년 전통시장 등 공동배송시스템 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "대전"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000122254"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-122191",
+   "kind": "local",
+   "title": "2026년 소상공인 사회보험료 지원",
+   "body": "자영업자 고용보험이나 중소기업사업주 산재보험에 가입한 경북 소상공인. 정부 지원과 함께 받을 수 있음",
+   "todo": [
+    "소상공인24, 1800-8730"
+   ],
+   "date": null,
+   "regions": [
+    "경북"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000122191"
+   },
+   "checked": "2026-12-30",
+   "money": "less",
+   "gain": "보험료 낸 금액의 10~40%"
+  },
+  {
+   "id": "l-122026",
+   "kind": "local",
+   "title": "2026년 소상공인 특례보증 지원 확대",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "경기 하남시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000122026"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-121681",
+   "kind": "local",
+   "title": "2026년 첫걸음입점 광주소상공인 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "전남광주 동구",
+    "전남광주 서구",
+    "전남광주 남구",
+    "전남광주 북구",
+    "전남광주 광산구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000121681"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-121671",
+   "kind": "local",
+   "title": "2026년 소상공인 상표 출원 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "충남"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000121671"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-121635",
+   "kind": "local",
+   "title": "2026년 지역 기업 온라인 입점지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "부산"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000121635"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-121593",
+   "kind": "local",
+   "title": "2026년 공산품 온라인 판로지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "충남"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000121593"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-121480",
+   "kind": "local",
+   "title": "2026년 TV홈쇼핑·데이터홈쇼핑 입점지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "all"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000121480"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-121193",
+   "kind": "local",
+   "title": "2026년 소상공인 상표출원 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "경남"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000121193"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-121063",
+   "kind": "local",
+   "title": "2026년 소상공인 사업정리 지원",
+   "body": "경기도에서 폐업했거나 폐업할 예정인 소상공인(폐업일 2025년 1월 1일 이후)",
+   "todo": [
+    "경기바로 누리집, 1600-8001"
+   ],
+   "date": null,
+   "regions": [
+    "경기"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [
+    "closing"
+   ],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000121063"
+   },
+   "checked": "2026-12-30",
+   "money": "get",
+   "gain": "재기장려금 200만 원과 1:1 컨설팅"
+  },
+  {
+   "id": "l-120944",
+   "kind": "local",
+   "title": "2026년 소상공인 신규채용 인건비 지원",
+   "body": "상시근로자 5인 미만이고 2025년 7월 1일 이전에 문을 연 광주 소상공인",
+   "todo": [
+    "광주시 기업지원시스템, 062-960-2633"
+   ],
+   "date": null,
+   "regions": [
+    "전남광주 동구",
+    "전남광주 서구",
+    "전남광주 남구",
+    "전남광주 북구",
+    "전남광주 광산구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [
+    "staff"
+   ],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000120944"
+   },
+   "checked": "2026-12-30",
+   "money": "get",
+   "gain": "월 50만 원, 최대 3개월(2명까지)"
+  },
+  {
+   "id": "l-120889",
+   "kind": "local",
+   "title": "2026년 소상공인 융자금 이차보전",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "전남광주 목포시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000120889"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-120829",
+   "kind": "local",
+   "title": "2026년 소상공인 재기지원자금 긴급 융자",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "울산"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000120829"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-120715",
+   "kind": "local",
+   "title": "2026년 중동사태 대응 소상공인 특례보증",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "전남광주 동구",
+    "전남광주 서구",
+    "전남광주 남구",
+    "전남광주 북구",
+    "전남광주 광산구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000120715"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-120268",
+   "kind": "local",
+   "title": "2026년 소상공인 경영안정자금",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "강원 원주시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000120268"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-120241",
+   "kind": "local",
+   "title": "2026년 2단계 희망 소상공인 경영안정자금",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "인천"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000120241"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-120234",
+   "kind": "local",
+   "title": "2026년 청년창업특례보증",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "전남광주 동구",
+    "전남광주 서구",
+    "전남광주 남구",
+    "전남광주 북구",
+    "전남광주 광산구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [
+    "young"
+   ],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000120234"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-120158",
+   "kind": "local",
+   "title": "2026년 중소기업·소상공인 운전자금",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "경기 양주시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000120158"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-120023",
+   "kind": "local",
+   "title": "2026년 소상공인 정책자금",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "경남"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000120023"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-119981",
+   "kind": "local",
+   "title": "2026년 새출발 재기지원(사업정리비, 교육비)",
+   "body": "새출발기금 채무조정 약정을 맺고 휴업·폐업한 전북 소상공인",
+   "todo": [
+    "전북소상공인광역지원센터 063-717-1313"
+   ],
+   "date": null,
+   "regions": [
+    "전북"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [
+    "closing"
+   ],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000119981"
+   },
+   "checked": "2026-12-30",
+   "money": "get",
+   "gain": "최대 600만 원"
+  },
+  {
+   "id": "l-119825",
+   "kind": "local",
+   "title": "2026년 온라인쇼핑몰(북소e몰) 입점",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "전남광주 북구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000119825"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-119802",
+   "kind": "local",
+   "title": "2026년 소상공인 비즈플러스카드 지원(법인사업자)",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "all"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000119802"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-119801",
+   "kind": "local",
+   "title": "2026년 소상공인 비즈플러스카드 지원(개인사업자)",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "all"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000119801"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-119739",
+   "kind": "local",
+   "title": "2026년 소상공인 온라인판로 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "all"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000119739"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-119490",
+   "kind": "local",
+   "title": "2026년 청년일자리도약장려금",
+   "body": "5인 이상 기업이 청년을 정규직으로 새로 뽑은 경우. 수도권은 취업애로청년만",
+   "todo": [
+    "고용24"
+   ],
+   "date": null,
+   "regions": [
+    "all"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [
+    "staff"
+   ],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000119490"
+   },
+   "checked": "2026-12-30",
+   "money": "get",
+   "gain": "1년 최대 720만 원"
+  },
+  {
+   "id": "l-119255",
+   "kind": "local",
+   "title": "2026년 소상공인 디지털 전환 지원",
+   "body": "옛 전남 지역에서 영업 중인 연 매출 10억 원 이하 소상공인",
+   "todo": [
+    "시·군 소상공인 담당 부서, 061-286-3783"
+   ],
+   "date": null,
+   "regions": [
+    "전남광주 목포시",
+    "전남광주 여수시",
+    "전남광주 순천시",
+    "전남광주 나주시",
+    "전남광주 광양시",
+    "전남광주 담양군",
+    "전남광주 곡성군",
+    "전남광주 구례군",
+    "전남광주 고흥군",
+    "전남광주 보성군",
+    "전남광주 화순군",
+    "전남광주 장흥군",
+    "전남광주 강진군",
+    "전남광주 해남군",
+    "전남광주 영암군",
+    "전남광주 무안군",
+    "전남광주 함평군",
+    "전남광주 영광군",
+    "전남광주 장성군",
+    "전남광주 완도군",
+    "전남광주 진도군",
+    "전남광주 신안군"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [
+    "sales10"
+   ],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000119255"
+   },
+   "checked": "2026-12-30",
+   "money": "get",
+   "gain": "최대 100만 원(키오스크, 테이블오더 등)"
+  },
+  {
+   "id": "l-119155",
+   "kind": "local",
+   "title": "2026년 폐업 소상공인 사업정리 지원",
+   "body": "2022년 1월 이후 전북에서 폐업한 임차 사업장",
+   "todo": [
+    "전북소상공인광역지원센터 063-717-1313"
+   ],
+   "date": null,
+   "regions": [
+    "전북"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [
+    "closing"
+   ],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000119155"
+   },
+   "checked": "2026-12-30",
+   "money": "get",
+   "gain": "최대 200만 원(철거, 원상복구 등)"
+  },
+  {
+   "id": "l-119083",
+   "kind": "local",
+   "title": "2026년 소상공인 상표출원 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "충북"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000119083"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-119045",
+   "kind": "local",
+   "title": "2026년 소상공인 상표출원 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "강원"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000119045"
+   },
+   "checked": "2026-12-30",
+   "money": "help"
+  },
+  {
+   "id": "l-119017",
+   "kind": "local",
+   "title": "2026년 새 길 여는 폐업지원",
+   "body": "2026년 10월까지 폐업 신고할 서울 점포형 소상공인(개업 6개월 이상)",
+   "todo": [
+    "서울신용보증재단 1577-6119"
+   ],
+   "date": null,
+   "regions": [
+    "서울"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [
+    "closing"
+   ],
+   "penalty": "",
+   "status": "접수 중",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000119017"
+   },
+   "checked": "2026-12-30",
+   "money": "get",
+   "until": "2026-10-31",
+   "gain": "최대 300만 원과 컨설팅 2회"
+  },
+  {
+   "id": "l-118881",
+   "kind": "local",
+   "title": "2026년 소공인 경영안정 및 성장지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "인천"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000118881"
+   },
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "l-118880",
+   "kind": "local",
+   "title": "2026년 소상공인 고용창출 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "인천"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [
+    "staff"
+   ],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000118880"
+   },
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "l-118879",
+   "kind": "local",
+   "title": "2026년 청년 창업가 육성 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "인천"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [
+    "young"
+   ],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000118879"
+   },
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "l-118496",
+   "kind": "local",
+   "title": "2026년 근로자 휴가지원",
+   "body": "소상공인 등에서 일하는 근로자",
+   "todo": [
+    "근로자 휴가지원사업 누리집, 1670-1330"
+   ],
+   "date": null,
+   "regions": [
+    "all"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [
+    "staff"
+   ],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000118496"
+   },
+   "checked": "2026-12-30",
+   "money": "help",
+   "gain": "직원 국내여행 경비 지원"
+  },
+  {
+   "id": "l-118108",
+   "kind": "local",
+   "title": "2026년 소규모 자영업자 LED간판 설치 지원",
+   "body": "은평구에서 99㎡ 미만 영업장을 운영하는 자영업자",
+   "todo": [
+    "은평구청 방문 접수, 02-351-7443"
+   ],
+   "date": null,
+   "regions": [
+    "서울 은평구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000118108"
+   },
+   "checked": "2026-12-30",
+   "money": "get",
+   "gain": "최대 80만 원"
+  },
+  {
+   "id": "l-118094",
+   "kind": "local",
+   "title": "2026년 상반기 중소기업육성기금 융자",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "서울 관악구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000118094"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117979",
+   "kind": "local",
+   "title": "2026년 (옛 중구) 소상공인 특례보증",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "인천 제물포구",
+    "인천 영종구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117979"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117972",
+   "kind": "local",
+   "title": "2026년 소상공인 특례보증 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "대전 중구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117972"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117964",
+   "kind": "local",
+   "title": "2026년 소상공인 특례보증 및 수수료 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "경기 수원시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117964"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117920",
+   "kind": "local",
+   "title": "2026년 소상공인 육성 특례보증",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "경기 안양시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117920"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117918",
+   "kind": "local",
+   "title": "2026년 소상공인 이자차액 보전금",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "경기 안양시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117918"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117889",
+   "kind": "local",
+   "title": "2026년 소상공인 고용보험료 지원",
+   "body": "자영업자 고용보험에 가입한 제주 소상공인",
+   "todo": [
+    "주소지 읍면동 주민센터 방문"
+   ],
+   "date": null,
+   "regions": [
+    "제주"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "접수 중",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117889"
+   },
+   "checked": "2026-12-30",
+   "money": "less",
+   "until": "2026-12-31",
+   "gain": "낸 보험료의 15~20%, 최대 5년"
+  },
+  {
+   "id": "l-117879",
+   "kind": "local",
+   "title": "2026년 일자리창출 소상공인 사회보험료 지원",
+   "body": "두루누리 지원을 받는 직원 10명 미만 제주 사업장. 새로 뽑은 직원분",
+   "todo": [
+    "제주도 노동일자리과 064-710-3797"
+   ],
+   "date": null,
+   "regions": [
+    "제주"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [
+    "staff"
+   ],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117879"
+   },
+   "checked": "2026-12-30",
+   "money": "less",
+   "gain": "두루누리 지원 뒤 남은 사업주 부담분 전액"
+  },
+  {
+   "id": "l-117791",
+   "kind": "local",
+   "title": "2026년 희망인천 특례보증 1단계",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "인천"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117791"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117751",
+   "kind": "local",
+   "title": "2026년 중소기업육성자금 융자",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "충남"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117751"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117656",
+   "kind": "local",
+   "title": "2026년 중소기업육성자금",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "강원 양양군"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117656"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117630",
+   "kind": "local",
+   "title": "2026년 인구감소지역 중소기업 특례보증",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "강원 횡성군"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117630"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117626",
+   "kind": "local",
+   "title": "2026년 중소기업육성자금 이차보전금",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "강원 속초시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117626"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117624",
+   "kind": "local",
+   "title": "2026년 소상공인 특례보증 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "강원 속초시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117624"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117621",
+   "kind": "local",
+   "title": "2026년 소상공인 특례보증 수수료 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "강원 속초시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117621"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117597",
+   "kind": "local",
+   "title": "2026년 소상공인 특례보증·이차보전",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "강원 태백시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117597"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117602",
+   "kind": "local",
+   "title": "2026년 중소기업육성자금",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "강원 춘천시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117602"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117588",
+   "kind": "local",
+   "title": "2026년 중소기업 특례보증",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "강원 춘천시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117588"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117579",
+   "kind": "local",
+   "title": "2026년 소상공인 융자금 이차보전",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "충북 단양군"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117579"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117576",
+   "kind": "local",
+   "title": "2026년 저신용 소상공인 대출이자 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "충북 괴산군"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117576"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117568",
+   "kind": "local",
+   "title": "2026년 일하는 기쁨 청년·여성 일자리 지원",
+   "body": "충북의 기업·농가·소상공인",
+   "todo": [
+    "충북기업진흥원 043-270-0263"
+   ],
+   "date": null,
+   "regions": [
+    "충북"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [
+    "staff"
+   ],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117568"
+   },
+   "checked": "2026-12-30",
+   "money": "get",
+   "gain": "인건비의 50%, 월 최대 57만 7,920원"
+  },
+  {
+   "id": "l-117534",
+   "kind": "local",
+   "title": "2026년 소상공인 특례보증",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "충남 태안군"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117534"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117498",
+   "kind": "local",
+   "title": "2026년 소상공인 특례보증",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "충남 공주시"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117498"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117495",
+   "kind": "local",
+   "title": "2026년 소상공인 특례보증 및 이차보전",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "전북 무주군"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117495"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117511",
+   "kind": "local",
+   "title": "2026년 소상공인 환경개선 지원",
+   "body": "진안군에 3년 이상 살고 1년 이상 영업한 소상공인",
+   "todo": [
+    "읍·면 행정복지센터, 063-430-8052"
+   ],
+   "date": null,
+   "regions": [
+    "전북 진안군"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117511"
+   },
+   "checked": "2026-12-30",
+   "money": "get",
+   "gain": "사업비의 50%, 최대 600만 원"
+  },
+  {
+   "id": "l-117510",
+   "kind": "local",
+   "title": "2026년 상공업 육성자금 대출",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "전북 진안군"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117510"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117309",
+   "kind": "local",
+   "title": "2026년 소상공인 육성자금(이자) 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "경남 함안군"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117309"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117277",
+   "kind": "local",
+   "title": "2026년 소상공인 생애 첫 창업 지원",
+   "body": "2026년에 하동군에서 처음 사업자등록을 한 가게",
+   "todo": [
+    "하동군청 055-880-2805"
+   ],
+   "date": null,
+   "regions": [
+    "경남 하동군"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117277"
+   },
+   "checked": "2026-12-30",
+   "money": "get",
+   "gain": "임대료 100만 원, 환경개선 600만 원, 배달료 100만 원까지"
+  },
+  {
+   "id": "l-117287",
+   "kind": "local",
+   "title": "2026년 소상공인 건강검진 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "경남 하동군"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117287"
+   },
+   "checked": "2026-12-30",
+   "money": "get"
+  },
+  {
+   "id": "l-117223",
+   "kind": "local",
+   "title": "2026년 1차 소상공인 초저금리 특별자금",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "대전"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117223"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117221",
+   "kind": "local",
+   "title": "소상공인 경영위기극복 특례보증",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "대전"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117221"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117094",
+   "kind": "local",
+   "title": "2026년 소상공인자금 융자",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "충남"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117094"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117103",
+   "kind": "local",
+   "title": "2026년 소상공인 특례보증",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "대전 유성구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117103"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-117071",
+   "kind": "local",
+   "title": "2026년 소상공인 보증료 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "부산 사상구"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000117071"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-116998",
+   "kind": "local",
+   "title": "2026년 소상공인육성자금(경북버팀금융) 이차보전",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "경북"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "예산이 떨어지면 마감",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/extldPbanc/PBLN_000000000116998"
+   },
+   "checked": "2026-12-30",
+   "money": "loan"
+  },
+  {
+   "id": "l-p872",
+   "kind": "local",
+   "title": "2027년 희망리턴패키지, 홈플러스 피해 소상공인 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "all"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "접수 중",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/pbanc/872"
+   },
+   "checked": "2026-12-30",
+   "until": "2027-01-08"
+  },
+  {
+   "id": "l-p869",
+   "kind": "local",
+   "title": "2026년 소공인 스마트역량교육",
+   "body": "소공인과 예비 소공인",
+   "todo": [
+    "소상공인24, 053-945-0955"
+   ],
+   "date": null,
+   "regions": [
+    "all"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "접수 중",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/pbanc/869"
+   },
+   "checked": "2026-12-30",
+   "money": "help",
+   "until": "2027-02-28",
+   "gain": "무료 온라인·오프라인 교육"
+  },
+  {
+   "id": "l-p679",
+   "kind": "local",
+   "title": "2026년 소상공인 정책자금 융자",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "all"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "접수 중",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/pbanc/679"
+   },
+   "checked": "2026-12-30",
+   "money": "loan",
+   "until": "2026-12-31"
+  },
+  {
+   "id": "l-p664",
+   "kind": "local",
+   "title": "2026년 우리동네 크라우드펀딩 지원",
+   "body": "대상과 금액은 공고에서 확인하세요.",
+   "todo": [],
+   "date": null,
+   "regions": [
+    "all"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "접수 중",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/pbanc/664"
+   },
+   "checked": "2026-12-30",
+   "money": "help",
+   "until": "2026-12-31"
+  },
+  {
+   "id": "l-p607",
+   "kind": "local",
+   "title": "고용보험이 없는 사장님 출산급여(유산·사산 포함)",
+   "body": "소득 활동을 하지만 고용보험 출산휴가급여를 받지 못하는 출산 여성. 1인 사업자 포함",
+   "todo": [
+    "고용24"
+   ],
+   "date": null,
+   "regions": [
+    "all"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [
+    "kid"
+   ],
+   "penalty": "",
+   "status": "상시 접수",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/pbanc/607"
+   },
+   "checked": "2026-12-30",
+   "money": "get",
+   "gain": "총 150만 원"
+  },
+  {
+   "id": "l-p825",
+   "kind": "local",
+   "title": "2026년 소상공인 산재보험료 지원",
+   "body": "중소기업사업주 산재보험에 가입한 울산 소상공인",
+   "todo": [
+    "소상공인24, 052-283-7195"
+   ],
+   "date": null,
+   "regions": [
+    "울산"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "접수 중",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/pbanc/825"
+   },
+   "checked": "2026-12-30",
+   "money": "less",
+   "until": "2026-12-31",
+   "gain": "낸 보험료의 30~50%, 3년"
+  },
+  {
+   "id": "l-p822",
+   "kind": "local",
+   "title": "2026년 소상공인 고용보험료 지원",
+   "body": "자영업자 고용보험에 가입한 울산 소상공인",
+   "todo": [
+    "소상공인24, 052-283-7195"
+   ],
+   "date": null,
+   "regions": [
+    "울산"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [],
+   "penalty": "",
+   "status": "접수 중",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/pbanc/822"
+   },
+   "checked": "2026-12-30",
+   "money": "less",
+   "until": "2026-12-31",
+   "gain": "낸 보험료의 15~30%, 3년"
+  },
+  {
+   "id": "l-p637",
+   "kind": "local",
+   "title": "2026년 소상공인 출산 지원(대체인력 인건비)",
+   "body": "충북 소상공인. 청주는 접수가 끝났음",
+   "todo": [
+    "소상공인24"
+   ],
+   "date": null,
+   "regions": [
+    "충북"
+   ],
+   "biz": [
+    "all"
+   ],
+   "cond": [
+    "kid"
+   ],
+   "penalty": "",
+   "status": "접수 중",
+   "law": "",
+   "src": {
+    "name": "소상공인24 공고",
+    "url": "https://www.sbiz24.kr/#/pbanc/637"
+   },
+   "checked": "2026-12-30",
+   "money": "get",
+   "until": "2026-12-31",
+   "gain": "대체인력 인건비"
   }
  ],
  "places": {
